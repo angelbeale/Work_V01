@@ -1,2 +1,5 @@
 node_modules
 dist
+# Drop folder: originals stay local, only processed copies are published
+inbox/*
+!inbox/README.md
