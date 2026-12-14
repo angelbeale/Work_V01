@@ -195,3 +195,6 @@ figcaption { margin-top: .6rem; font-size: .75rem; color: var(--muted); }
   .row.cols-2, .row.cols-3, .row.cols-4 { grid-template-columns: 1fr; }
   .page-head { flex-direction: column; }
 }
+
+/* Photo covers fill the whole tile */
+.tile.fill img, .cols-2 .tile.fill img { width: 100%; height: 100%; object-fit: cover; }

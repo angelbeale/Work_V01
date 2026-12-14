@@ -5,6 +5,8 @@
 //   - `section` groups projects under a heading (e.g. "SEL-01"), in order of first appearance.
 //   - Within a section, rows follow the rhythm 2, 4, 3, 2, 4, 3... columns.
 //   - `specs` are the small label / value rows under each title.
+//   - `coverFill: true` makes the cover fill its tile (for photos); otherwise
+//     it sits small on the grey tile (for cut-out objects).
 //
 // `blocks` is the body of the project page, rendered top to bottom.
 // Supported block types (see src/components/Block.jsx):
@@ -32,7 +34,18 @@ const placeholder = (n, title, discipline, medium) => ({
 })
 
 export const projects = [
-  placeholder('01', 'Project One', 'Game', 'WebGL'),
+  {
+    slug: 'ring',
+    title: 'Ring',
+    section: 'SEL-01',
+    cover: '/projects/ring/tor1.webp',
+    coverFill: true, // photo fills the whole tile instead of sitting on grey
+    specs: { Discipline: 'Object', Medium: 'Textile, wire', Year: '2019' },
+    summary: 'A ring of stretched red fabric on a flexible wire frame, held up against the sky.',
+    blocks: [
+      { type: 'image', src: '/projects/ring/tor1.webp', alt: 'A person holds up a large red fabric ring above a lake', wide: true },
+    ],
+  },
   placeholder('02', 'Project Two', 'Identity', 'Print'),
   placeholder('03', 'Project Three', 'Diagram', 'Vector'),
   placeholder('04', 'Project Four', 'Motion', 'Video'),
